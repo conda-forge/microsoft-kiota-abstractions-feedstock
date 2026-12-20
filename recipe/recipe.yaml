@@ -1,6 +1,6 @@
 context:
   name: microsoft-kiota-abstractions
-  version: "1.19.0"
+  version: "1.19.1"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/microsoft_kiota_abstractions-${{ version }}.tar.gz
-  sha256: 369580757355ddb24bddabcbdabace3a0af09e31a7517d0c74455079973ecb75
+  sha256: 118de47c4340722ed114306e3b268fbcf79c4961152670aeedddf2194ac255e6
 
 build:
   noarch: python
